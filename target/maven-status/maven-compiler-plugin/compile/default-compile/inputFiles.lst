@@ -1,0 +1,9 @@
+/workspace/src/main/java/com/example/userregistrationapp/config/SecurityConfig.java
+/workspace/src/main/java/com/example/userregistrationapp/controller/HomeController.java
+/workspace/src/main/java/com/example/userregistrationapp/controller/DashboardController.java
+/workspace/src/main/java/com/example/userregistrationapp/controller/LoginController.java
+/workspace/src/main/java/com/example/userregistrationapp/controller/RegistrationController.java
+/workspace/src/main/java/com/example/userregistrationapp/service/UserService.java
+/workspace/src/main/java/com/example/userregistrationapp/entity/User.java
+/workspace/src/main/java/com/example/userregistrationapp/repository/UserRepository.java
+/workspace/src/main/java/com/example/userregistrationapp/UserRegistrationAppApplication.java

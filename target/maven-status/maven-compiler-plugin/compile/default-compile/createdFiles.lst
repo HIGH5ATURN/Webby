@@ -1,0 +1,9 @@
+com/example/userregistrationapp/controller/RegistrationController.class
+com/example/userregistrationapp/controller/HomeController.class
+com/example/userregistrationapp/controller/LoginController.class
+com/example/userregistrationapp/UserRegistrationAppApplication.class
+com/example/userregistrationapp/repository/UserRepository.class
+com/example/userregistrationapp/config/SecurityConfig.class
+com/example/userregistrationapp/entity/User.class
+com/example/userregistrationapp/controller/DashboardController.class
+com/example/userregistrationapp/service/UserService.class
